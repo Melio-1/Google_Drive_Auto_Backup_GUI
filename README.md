@@ -127,7 +127,7 @@ source ~/.venvs/google/bin/activate
 **Windows PowerShell**
 
 ```powershell
-.\.venv\Scripts\Activate.ps1
+py %USERPROFILE%\.venvs\google\Scripts\Activate.ps1
 ```
 
 ### 3. Install the dependencies
