@@ -112,6 +112,8 @@ cd Google_Drive_Auto_Backup_GUI
 
 ### 2. Create a virtual environment
 
+**Linux / macOS**
+
 ```bash
 python3 -m venv ~/.venvs/google
 ```
