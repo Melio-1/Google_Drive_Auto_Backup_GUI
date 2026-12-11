@@ -220,7 +220,7 @@ Specify the folder to monitor:
 ```bash
 python3 Drive_Auto_Backup.py --dir /path/to/your/Backup
 ```
- 
+
 The selected directory is created if it does not already exist.
 
 ## Using the GUI
@@ -399,7 +399,7 @@ Check the Activity panel or terminal output for the error message. Verify intern
 
 ## License
 
-This project is licensed under the **MIT License**. See the [`LICENSE`](LICENSE) file for details.
+This project is licensed under the **MIT License**. See the [`LICENSE`](LICENSE.md) file for details.
 
 ## Acknowledgments
 
