@@ -399,7 +399,7 @@ Check the Activity panel or terminal output for the error message. Verify intern
 
 ## License
 
-This project is licensed under the **MIT License**. See the [`LICENSE`](LICENSE.m) file for details.
+This project is licensed under the **MIT License**. See the [`LICENSE`](LICENSE.md) file for details.
 
 ## Acknowledgments
 
